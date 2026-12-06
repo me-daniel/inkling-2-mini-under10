@@ -535,3 +535,13 @@ Decided after G2 failed and after these facts: X2 (UD-IQ2_XXS with only its 7 NV
 - llama.cpp's `-hf repo` without a tag takes the first GGUF of the repo's alphabetical file list (master `common/download.cpp`, `find_best_model`; no Q4_K_M or Q8_0 file exists). After the other session's labeled copies (HF 3fe3e33) that was Inkling-2-Mini-Metal-8.9G-IQ2_XXS.gguf.
 - HF 2f08407b9: Inkling-2-Mini-Metal-11.6G-IQ3_XXS.gguf, a server-side copy of refined2 (sha256 8771750193bb...), sorts first. Checked against the live list with the same rules: bare `-hf` and `:IQ3_XXS` load refined2; `:IQ2_XXS` and `:8.9G` load this repo's file.
 - "held-out" instead of "sealed" for T3 (the sibling opened T3 for v2m on 23 Nov): in the HF section (same commit), README, drafts/hf-section.md and scripts/card.py.
+
+## 3 Dec 2026, 23:08: pointer, the 9 GB tier moves to the sibling repo
+
+- The next 9 GB file is built in `../inkling-2-mini-quant` as its Addendum H amendment 33 (plan `docs/plan-9gb-v2.md`, results `results/a33/`), because the code refiner, the DV/A5 sets and the v1.3 pipeline live there. This repo keeps c1's record; c1 and m0rk are read from `models/release/` there, unchanged.
+- Measured there on DV: c1-A / UD-IQ2_XXS 1.023 [1.004, 1.043]; Ora Computing's 2.6bpw file (8.45 GB, 1 Dec) / UD-IQ2_XXS 1.221 [1.197, 1.244].
+
+## 6 Dec 2026, 23:44: pointer, the 8.9G name now holds a new file
+
+- `Inkling-2-Mini-Metal-8.9G.gguf` and its twin `-8.9G-IQ2_XXS.gguf` on Hugging Face now hold the file built in `../inkling-2-mini-quant` (amendment 33, 8.88 GB, sha256 2dd6a732...a3cb9). Record and numbers: that repo's CHANGELOG (6 Dec) and `results/a33/release.md`.
+- This repo's c1 (8.93 GB, sha256 a01a9156...) stays the record of the previous file; it remains in the Hub history.
